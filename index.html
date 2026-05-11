@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TeamBees Billing Engine Manual</title>
+    <meta name="description" content="Employee manual for TeamBees Billing Engine workflows, pages, and actions.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <aside class="sidebar" aria-label="Manual navigation">
+      <a class="brand" href="#home" aria-label="Open manual home">
+        <img src="images/TeamBeesLOgo.png" alt="TeamBees">
+        <span>
+          <strong>TeamBees</strong>
+          <small>Billing Manual</small>
+        </span>
+      </a>
+      <label class="search-wrap">
+        <span>Search</span>
+        <input id="searchInput" type="search" placeholder="Find page, action, workflow">
+      </label>
+      <nav id="navList"></nav>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <div>
+          <p id="eyebrow">Manual</p>
+          <h1 id="pageTitle">TeamBees Billing Engine Manual</h1>
+        </div>
+        <div class="top-actions">
+          <button id="expandAll" type="button">Expand actions</button>
+          <button id="printPage" type="button">Print</button>
+        </div>
+      </header>
+
+      <section id="content" class="content" aria-live="polite"></section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
